@@ -9,5 +9,3 @@
 - 🛠️ Building small browser tools that just work, with no signup and no fluff
 - 💻 Fixing and cleaning up Windows PCs and laptops in Beaverton and Hillsboro: flat price agreed up front, most jobs back in 1 to 2 days
 - 🎮 Off the clock: Tarkov, Deadlock, League, CS2, Minecraft
-
-**Need your PC fixed?** [Beaverton PC Repair](https://muse.ai/s/beaverton-pc-repair-uxa6nxhxyoxmxxug/VcOzc8Xi1INq2Fc1FD8MFVdElGFUHDmSle9pc5xAGVU)
