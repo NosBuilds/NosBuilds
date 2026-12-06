@@ -8,4 +8,4 @@
 
 - 🛠️ Building whatever I'm into: web tools, PC utilities, apps
 - 💻 Fixing and cleaning up Windows PCs and laptops in Beaverton and Hillsboro: flat price agreed up front, most jobs back in 1 to 2 days
-- 🎮 Off the clock: Tarkov, Deadlock, League, CS2, Minecraft
+- 🎮 Off the clock: Apex, Deadlock, League, CS2, Minecraft
